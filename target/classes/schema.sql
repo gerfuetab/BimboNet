@@ -1,0 +1,30 @@
+CREATE TABLE producto(
+ id BIGINT AUTO_INCREMENT PRIMARY KEY,
+ nombre VARCHAR(100),
+ descripcion VARCHAR(255),
+ precio DOUBLE,
+ stock INT,
+ activo BOOLEAN
+);
+
+CREATE TABLE VENTA (
+    ID BIGINT AUTO_INCREMENT PRIMARY KEY,
+    TOTAL DOUBLE,
+    NUMERO_PRODUCTOS INT,
+    FECHA_HORA TIMESTAMP
+);
+
+CREATE TABLE detalle_venta(
+ id BIGINT AUTO_INCREMENT PRIMARY KEY,
+ producto_id BIGINT,
+ cantidad INT,
+ precio DOUBLE,
+ venta_id BIGINT
+);
+
+CREATE TABLE compra_proveedor(
+ id BIGINT AUTO_INCREMENT PRIMARY KEY,
+ producto_id BIGINT,
+ cantidad INT,
+ fecha TIMESTAMP
+);

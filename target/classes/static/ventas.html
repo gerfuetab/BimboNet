@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>BimboNet - Punto de Venta</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h2 { margin-top: 30px; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { border: 1px solid #ccc; padding: 6px; text-align: center; }
+        button { padding: 5px 10px; }
+    </style>
+</head>
+<body>
+
+<h1>BimboNet – Venta de Productos</h1>
+
+<!-- PRODUCTOS -->
+<h2>Productos disponibles</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Precio</th>
+            <th>Stock</th>
+            <th>Acción</th>
+        </tr>
+    </thead>
+    <tbody id="tablaProductos"></tbody>
+</table>
+
+<!-- CARRITO -->
+<h2>Carrito de compras</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Producto</th>
+            <th>Cantidad</th>
+            <th>Quitar</th>
+        </tr>
+    </thead>
+    <tbody id="tablaCarrito"></tbody>
+</table>
+
+<br>
+<button onclick="comprar()">Comprar</button>
+
+<script src="js/ventas.js"></script>
+</body>
+</html>

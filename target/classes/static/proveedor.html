@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>BimboNet - Proveedor</title>
+    <style>
+        body { font-family: Arial; margin: 20px; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { border: 1px solid #ccc; padding: 6px; text-align: center; }
+        input { width: 70px; }
+        button { padding: 4px 8px; }
+    </style>
+</head>
+<body>
+
+<h1>Compra a Proveedor / Administración</h1>
+
+<button onclick="irMenu()">Volver al Menú</button>
+
+<h2>Productos</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Producto</th>
+            <th>Activo</th>
+            <th>Stock</th>
+            <th>Cantidad a comprar</th>
+            <th>Comprar</th>
+            <th>Desactivar</th>
+        </tr>
+    </thead>
+    <tbody id="tablaProductos"></tbody>
+</table>
+
+<script src="js/proveedor.js"></script>
+</body>
+</html>

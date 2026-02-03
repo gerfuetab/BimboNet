@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>BimboNet</title>
+    <style>
+        body { font-family: Arial; text-align: center; margin-top: 80px; }
+        button { width: 220px; padding: 15px; margin: 15px; font-size: 16px; }
+    </style>
+</head>
+<body>
+
+<h1>BimboNet</h1>
+<h3>Sistema de Inventario y Ventas</h3>
+
+<button onclick="irVentas()">Venta / Carrito</button>
+<br>
+<button onclick="irAlta()">Alta de Producto</button>
+<br>
+<button onclick="irProveedor()">Compra a Proveedor</button>
+
+<script>
+    function irVentas() {
+        window.location.href = '/ventas.html';
+    }
+    function irAlta() {
+        window.location.href = '/alta-producto.html';
+    }
+    function irProveedor() {
+        window.location.href = '/proveedor.html';
+    }
+</script>
+
+</body>
+</html>
